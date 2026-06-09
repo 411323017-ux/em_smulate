@@ -1,0 +1,18 @@
+# Python
+**/__pycache__/
+**/*.pyc
+esp32_em_simulate/.venv/
+esp32_em_simulate/.vscode/
+
+# ESP32 local outputs
+esp32_em_simulate/*.log
+
+# Quartus / FPGA generated files
+fpga_em_simulate/quartus_project/db/
+fpga_em_simulate/quartus_project/output_files/
+fpga_em_simulate/quartus_project/incremental_db/
+fpga_em_simulate/quartus_project/simulation/modelsim/
+fpga_em_simulate/rtl/greybox_tmp/
+fpga_em_simulate/**/greybox_tmp/
+fpga_em_simulate/**/output_files/
+fpga_em_simulate/**/incremental_db/
